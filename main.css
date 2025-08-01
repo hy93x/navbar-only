@@ -1,0 +1,287 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    font-family: sans-serif;
+    height: 1000px;
+}
+
+/* first navbar assignment */
+
+.general-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px 70px;
+    background-color: rgb(8, 8, 49);
+    color: white;
+    text-align: center;
+    align-items: center;
+}
+
+.left-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0px 10px;
+    align-items: center;
+}
+
+.nav-logo{
+    padding: 0px 20px;
+}
+
+.nav-list ul{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.nav-list ul li{
+    padding: 0px 10px;
+}
+
+.right-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.right-list ul{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.right-list ul li{
+    padding: 0px 10px;
+}
+
+.right-button{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right-button ul{
+display: flex;
+padding: 0px 10px;
+flex-wrap: wrap;
+}
+
+.right-button ul li{
+    padding: 0px 10px;
+}
+
+.right-button button{
+    height: 6vh;
+    width: 85px;
+    background-color: transparent;
+    color: white;
+    border-radius: 7px;
+    border: 1px solid;
+}
+
+
+
+
+
+
+
+/* 2nd navbar assignment */
+
+.second-gen-con{
+    
+    height: 15vh;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10px 40px;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0px 1px 0px;
+    background-color: bisque;
+}
+
+.second-left-nav ul{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.second-left-nav ul li{
+    padding: 0px 10px;
+    font-weight: bold;
+}
+
+.second-right-nav ul{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.second-right-nav ul li{
+    padding: 0px 10px;
+    font-weight: bold;
+
+}
+
+
+
+
+/* third navbar  assignment */
+
+.third-gen-navbar{
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+text-align: center;
+align-items: center;
+padding: 0px 30px;
+background-color: rgb(155, 151, 151);
+height: 15vh;
+}
+
+.third-navbar-list ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.third-navbar-list ul li{
+    padding: 0px 10px;
+}
+
+.third-right-navbar{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    font-weight: bold;
+}
+
+.third-right-navbar ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.third-right-navbar ul li{
+    padding: 0px 15px;
+}
+
+
+
+/* fourth navbar assignment */
+
+.fourth-gen-bar{
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0px 50px;
+    background-color: rgb(44, 14, 40);
+    color: white;
+    align-items: center;
+    height: 20vh;
+    box-shadow: 10px 20px 20px  rgba(rgb(238, 227, 227));
+}
+
+
+
+
+
+.fourth-navbar-list ul{
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+}
+
+.fourth-navbar-list ul li{
+    padding: 0px 10px;
+}
+
+.fourth-left-navbar{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.fourth-left-navbar ul li{
+    padding: 0px 15px;
+}
+
+.fourth-left-navbar button{
+    height: 6vh;
+    width: 90px;
+    background-color: purple;
+    color: white;
+    border-radius: 7px;
+    border: none;
+}
+
+
+
+/* fifth navbar */
+
+.five{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 30px 70px;
+  font-weight: 600;
+  /* height: 100px; */
+  box-shadow: 0px 2px 5px #777;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  align-items: center;
+  /* position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 1em; */
+  background-color: white;
+  
+}
+
+h1{
+color: hwb(281 24% 22% / 0.841) ;
+}
+
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+ul li {
+  padding: 20px;
+}
+
+.five-navbar-button button {
+  background-color: hwb(281 24% 22% / 0.841);
+  color: white;
+  height: 70px;
+  width: 200px;
+  font-weight: 1000;
+  border: 0;
+  border-radius: 7%;
+  font-size: large;
+  margin-right: 100px;
+}
+
+
+.connect{
+    margin-top: 200px;
+}
+
+ 
+@media (min-width: 769px){
+    
+} 
